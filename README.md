@@ -39,7 +39,7 @@ Check out more of my work [here](https://tjiuce.vercel.app).
 
 -->
 
-<img src="https://raw.githubusercontent.com/tjiuce/tjiuce/main/tjiuce.svg?v=1796516689" width="100%" alt="GitHub Stats" />
+<img src="https://raw.githubusercontent.com/tjiuce/tjiuce/main/tjiuce.svg?v=1796603415" width="100%" alt="GitHub Stats" />
 
 <!--
 <div align="center">
