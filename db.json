@@ -1,12 +1,12 @@
 {
   "username": "tjiuce",
-  "last_updated": "2026-12-29T02:01:53.235482+00:00",
+  "last_updated": "2026-12-29T23:51:15.610023+00:00",
   "version": "1.0",
   "stats": {
     "public_repos": 72,
     "stars": 253,
     "forks": 190,
-    "commits": 5253,
+    "commits": 5254,
     "prs": 40,
     "issues": 55,
     "reviews": 210,
@@ -14,16 +14,16 @@
     "additions": 644328,
     "deletions": 148421,
     "languages": {
-      "JavaScript": 4986015,
-      "CSS": 36948299,
+      "JavaScript": 5051636,
+      "CSS": 37216031,
       "Jupyter": 500,
-      "C++": 60976,
-      "Python": 4977325,
-      "C": 51212,
-      "TeX": 47462946,
-      "HTML": 27378893,
-      "Jupyter Notebook": 2357500,
-      "Dart": 4820
+      "C++": 61418,
+      "Python": 5013391,
+      "C": 51582,
+      "TeX": 47806882,
+      "HTML": 28140006,
+      "Jupyter Notebook": 2374566,
+      "Dart": 5061
     },
     "daily_commits": [
       0,
@@ -55,7 +55,7 @@
       9,
       18,
       3,
-      8
+      10
     ],
     "daily_dates": [
       "2026-11-30",
@@ -139,7 +139,7 @@
         1,
         0,
         1,
-        1,
+        2,
         3
       ],
       [
@@ -276,23 +276,23 @@
     "top_languages": [
       [
         "TeX",
-        47462946
+        47806882
       ],
       [
         "CSS",
-        36948299
+        37216031
       ],
       [
         "HTML",
-        27378893
+        28140006
       ],
       [
         "JavaScript",
-        4986015
+        5051636
       ],
       [
         "Python",
-        4977325
+        5013391
       ]
     ]
   }
